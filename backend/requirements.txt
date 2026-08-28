@@ -1,0 +1,14 @@
+geopy
+rich
+python-dotenv
+openai
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+asyncpg
+psycopg2-binary
+pydantic
+pydantic-settings
+httpx
+aiosqlite
